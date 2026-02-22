@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nguyen Thien Nhan | Student Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --secondary: #34495e;
+            --accent: #e67e22; /* Màu cam đất tạo sự năng động nhưng không chói */
+            --bg: #fdfdfd;
+            --text: #333;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+            color: var(--text);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            background: white;
+            padding: 50px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        /* Header đơn giản, tinh tế */
+        header {
+            border-bottom: 2px solid #eee;
+            padding-bottom: 30px;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            margin: 0;
+            color: var(--primary);
+            font-size: 2.2rem;
+        }
+
+        .role {
+            color: var(--secondary);
+            font-size: 1.1rem;
+            margin-top: 5px;
+            font-weight: 500;
+        }
+
+        .contact-line {
+            margin-top: 15px;
+            font-size: 0.95rem;
+            color: #666;
+        }
+        
+        .contact-line a {
+            color: var(--accent);
+            text-decoration: none;
+            margin-right: 15px;
+        }
+
+        /* Các phần nội dung */
+        h2 {
+            font-size: 1.4rem;
+            color: var(--primary);
+            margin-top: 0;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: 600;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        /* Kỹ năng dạng thẻ */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .skill-category h3 {
+            font-size: 1rem;
+            margin-bottom: 10px;
+            color: var(--secondary);
+        }
+
+        .skill-list span {
+            display: inline-block;
+            background: #f0f2f5;
+            padding: 6px 12px;
+            border-radius: 4px;
+            font-size: 0.9rem;
+            margin-right: 5px;
+            margin-bottom: 5px;
+            color: #444;
+        }
+
+        /* Dự án */
+        .project {
+            background: #fafafa;
+            border-left: 4px solid var(--accent);
+            padding: 15px 20px;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .project-title {
+            font-weight: bold;
+            font-size: 1.1rem;
+            color: var(--primary);
+        }
+        
+        .project-role {
+            font-size: 0.9rem;
+            color: #777;
+            margin-bottom: 8px;
+            display: block;
+        }
+
+        ul {
+            margin: 0;
+            padding-left: 20px;
+        }
+        
+        li { margin-bottom: 5px; }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            font-size: 0.85rem;
+            color: #999;
+            margin-top: 50px;
+            border-top: 1px solid #eee;
+            padding-top: 20px;
+        }
+
+        @media (max-width: 600px) {
+            .container { margin: 20px; padding: 30px; }
+            .skills-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>Nguyen Thien Nhan</h1>
+        <div class="role">International Economics Student | Foreign Trade University (FTU)</div>
+        <div class="contact-line">
+            <a href="mailto:emailcuaban@gmail.com"><i class="fa-solid fa-envelope"></i> Email Me</a>
+            <a href="#"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+        </div>
+    </header>
+
+    <section>
+        <h2>Objective</h2>
+        <p>
+            A dedicated second-year student majoring in International Economics. I am building a strong foundation in economic theories and familiarizing myself with data analysis tools. I am eager to apply my academic knowledge and teamwork skills in a professional internship environment to learn and grow.
+        </p>
+    </section>
+
+    <section>
+        <h2>Education</h2>
+        <div style="margin-bottom: 10px;">
+            <strong>Foreign Trade University (FTU)</strong>
+            <span style="float: right; color: #666;">2024 - Present</span>
+        </div>
+        <div>Bachelor of International Economics (Year 2)</div>
+        <div style="font-size: 0.9rem; color: #666; margin-top: 5px;">
+            Currently focusing on Micro/Macroeconomics and Introduction to Econometrics.
+        </div>
+    </section>
+
+    <section>
+        <h2>Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-category">
+                <h3><i class="fa-solid fa-laptop-code"></i> Technical & Office</h3>
+                <div class="skill-list">
+                    <span>Microsoft Office (Word, Excel, PPT)</span>
+                    <span>Basic Python Syntax</span>
+                    <span>Basic SQL Queries</span>
+                    <span>Stata (Introductory)</span>
+                </div>
+            </div>
+            <div class="skill-category">
+                <h3><i class="fa-solid fa-users"></i> Soft Skills</h3>
+                <div class="skill-list">
+                    <span>Teamwork & Collaboration</span>
+                    <span>Research & Information Gathering</span>
+                    <span>Time Management</span>
+                    <span>English Proficiency</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Projects & Activities</h2>
+        <div class="project">
+            <div class="project-title">HourSkill Project</div>
+            <span class="project-role">Role: Member / Team Coordinator</span>
+            <p style="font-size: 0.95rem; margin-bottom: 10px;">
+                An academic project focused on developing a skill-sharing platform concept.
+            </p>
+            <ul>
+                <li>Collaborated with team members to brainstorm ideas and plan project phases.</li>
+                <li>Assisted in tracking project progress to ensure deadlines were met.</li>
+                <li>Conducted basic research and data gathering to support the project's feasibility study.</li>
+            </ul>
+        </div>
+    </section>
+
+    <div class="footer">
+        © 2026 Nguyen Thien Nhan. A portfolio of a learner.
+    </div>
+</div>
+
+</body>
+</html>
